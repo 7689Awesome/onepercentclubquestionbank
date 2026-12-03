@@ -1,0 +1,110 @@
+{
+  "id": "my-jake-3097e2",
+  "name": "My Jake",
+  "hero": "jake",
+  "lands": [
+    "corn",
+    "corn",
+    "corn",
+    "corn"
+  ],
+  "cards": [
+    {
+      "key": "archer-dan",
+      "n": 1
+    },
+    {
+      "key": "big-foot",
+      "n": 2
+    },
+    {
+      "key": "corn-lord",
+      "n": 1
+    },
+    {
+      "key": "corn-ronin",
+      "n": 3
+    },
+    {
+      "key": "cornataur",
+      "n": 2
+    },
+    {
+      "key": "drooling-dude",
+      "n": 1
+    },
+    {
+      "key": "evil-eye",
+      "n": 1
+    },
+    {
+      "key": "field-reaper",
+      "n": 1
+    },
+    {
+      "key": "field-stalker",
+      "n": 2
+    },
+    {
+      "key": "husker-knight",
+      "n": 2
+    },
+    {
+      "key": "legion-of-earlings",
+      "n": 2
+    },
+    {
+      "key": "patchy-the-pumpkin",
+      "n": 2
+    },
+    {
+      "key": "phyllis",
+      "n": 1
+    },
+    {
+      "key": "travelin-farmer",
+      "n": 2
+    },
+    {
+      "key": "wall-of-ears",
+      "n": 2
+    },
+    {
+      "key": "corn-scepter",
+      "n": 2
+    },
+    {
+      "key": "cross-pollination",
+      "n": 1
+    },
+    {
+      "key": "field-of-nightmares",
+      "n": 2
+    },
+    {
+      "key": "reclaim-landscape",
+      "n": 2
+    },
+    {
+      "key": "teleport",
+      "n": 2
+    },
+    {
+      "key": "blood-fortress",
+      "n": 2
+    },
+    {
+      "key": "celestial-castle",
+      "n": 1
+    },
+    {
+      "key": "silo-of-truth",
+      "n": 2
+    },
+    {
+      "key": "tough-lumberjill",
+      "n": 1
+    }
+  ],
+  "author": "Rumi"
+}
