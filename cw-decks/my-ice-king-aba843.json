@@ -1,0 +1,110 @@
+{
+  "id": "my-ice-king-aba843",
+  "name": "My Ice King",
+  "hero": "iceking",
+  "lands": [
+    "icy",
+    "icy",
+    "icy",
+    "icy"
+  ],
+  "cards": [
+    {
+      "key": "nice-ice-baby",
+      "n": 2
+    },
+    {
+      "key": "celestial-castle",
+      "n": 1
+    },
+    {
+      "key": "abdominal-snowman",
+      "n": 2
+    },
+    {
+      "key": "boarder-collie",
+      "n": 1
+    },
+    {
+      "key": "cold-soldier",
+      "n": 2
+    },
+    {
+      "key": "emperor-penguin",
+      "n": 2
+    },
+    {
+      "key": "frost-dragon",
+      "n": 2
+    },
+    {
+      "key": "frozen-fish",
+      "n": 2
+    },
+    {
+      "key": "icemeister",
+      "n": 2
+    },
+    {
+      "key": "reign-deer",
+      "n": 2
+    },
+    {
+      "key": "slay-rider",
+      "n": 2
+    },
+    {
+      "key": "snow-angel",
+      "n": 1
+    },
+    {
+      "key": "snow-bunny",
+      "n": 2
+    },
+    {
+      "key": "snow-dog",
+      "n": 2
+    },
+    {
+      "key": "spike-icicle",
+      "n": 2
+    },
+    {
+      "key": "sprucy-lucy",
+      "n": 1
+    },
+    {
+      "key": "freeze-ray",
+      "n": 2
+    },
+    {
+      "key": "freezing-point",
+      "n": 2
+    },
+    {
+      "key": "frosty-frolic",
+      "n": 2
+    },
+    {
+      "key": "frozen-heart",
+      "n": 2
+    },
+    {
+      "key": "snow-way",
+      "n": 1
+    },
+    {
+      "key": "crystal-palace",
+      "n": 1
+    },
+    {
+      "key": "ice-olation-cell",
+      "n": 1
+    },
+    {
+      "key": "snow-business",
+      "n": 1
+    }
+  ],
+  "author": "nimoon"
+}
