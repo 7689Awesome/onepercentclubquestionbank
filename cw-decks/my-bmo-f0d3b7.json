@@ -1,0 +1,114 @@
+{
+  "id": "my-bmo-f0d3b7",
+  "name": "My BMO",
+  "hero": "bmo",
+  "lands": [
+    "swamp",
+    "swamp",
+    "swamp",
+    "swamp"
+  ],
+  "cards": [
+    {
+      "key": "blood-fortress",
+      "n": 2
+    },
+    {
+      "key": "celestial-castle",
+      "n": 1
+    },
+    {
+      "key": "blonde-merwitch",
+      "n": 1
+    },
+    {
+      "key": "chest-burster",
+      "n": 2
+    },
+    {
+      "key": "dark-angel",
+      "n": 1
+    },
+    {
+      "key": "dr-death",
+      "n": 1
+    },
+    {
+      "key": "extraordinary-spider",
+      "n": 2
+    },
+    {
+      "key": "gray-eyebat",
+      "n": 2
+    },
+    {
+      "key": "green-mermaid",
+      "n": 2
+    },
+    {
+      "key": "green-merman",
+      "n": 1
+    },
+    {
+      "key": "hot-eyebat",
+      "n": 2
+    },
+    {
+      "key": "immortal-maize-walker",
+      "n": 2
+    },
+    {
+      "key": "mace-stump",
+      "n": 2
+    },
+    {
+      "key": "mouthball",
+      "n": 2
+    },
+    {
+      "key": "red-eyeling",
+      "n": 2
+    },
+    {
+      "key": "teeth-leaf",
+      "n": 1
+    },
+    {
+      "key": "tree-of-undeath",
+      "n": 1
+    },
+    {
+      "key": "wandering-bald-man",
+      "n": 2
+    },
+    {
+      "key": "abraca-amadeus",
+      "n": 1
+    },
+    {
+      "key": "bone-wand",
+      "n": 2
+    },
+    {
+      "key": "magic-ring-ding",
+      "n": 2
+    },
+    {
+      "key": "ogre-gas",
+      "n": 2
+    },
+    {
+      "key": "snake-eye-ring",
+      "n": 2
+    },
+    {
+      "key": "palace-of-bone",
+      "n": 1
+    },
+    {
+      "key": "spirit-tower",
+      "n": 1
+    }
+  ],
+  "author": "Rumi"
+}
