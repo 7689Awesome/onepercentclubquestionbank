@@ -1,0 +1,24 @@
+{
+  "id": "gkseed359",
+  "kind": "standard",
+  "starter": {
+    "q": "Which American architect designed Fallingwater?",
+    "a": "Frank Lloyd Wright"
+  },
+  "topic": "Architects",
+  "bonuses": [
+    {
+      "q": "Which Iraqi-British architect was the first woman to win the Pritzker Prize?",
+      "a": "Zaha Hadid"
+    },
+    {
+      "q": "Which Spanish architect's works fill Barcelona, including Park Güell?",
+      "a": "Antoni Gaudí"
+    },
+    {
+      "q": "Which Swiss-French architect designed the Villa Savoye?",
+      "a": "Le Corbusier"
+    }
+  ],
+  "updated": "2026-12-04T00:16:11.8261763+08:00"
+}

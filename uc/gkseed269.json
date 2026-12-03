@@ -1,0 +1,24 @@
+{
+  "id": "gkseed269",
+  "kind": "standard",
+  "starter": {
+    "q": "In which Italian city did the Renaissance begin, under the patronage of the Medici family?",
+    "a": "Florence"
+  },
+  "topic": "The Renaissance",
+  "bonuses": [
+    {
+      "q": "Which Florentine wrote 'The Prince', a guide to political power?",
+      "a": "Niccolò Machiavelli"
+    },
+    {
+      "q": "Which Renaissance painter's 'The Birth of Venus' hangs in the Uffizi?",
+      "a": "Sandro Botticelli"
+    },
+    {
+      "q": "Which painter's 'School of Athens' decorates the Vatican?",
+      "a": "Raphael"
+    }
+  ],
+  "updated": "2026-12-04T00:16:11.6703607+08:00"
+}

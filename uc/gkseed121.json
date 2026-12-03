@@ -1,0 +1,24 @@
+{
+  "id": "gkseed121",
+  "kind": "standard",
+  "starter": {
+    "q": "Which Asian city, a special administrative region of China, was under British rule until 1997?",
+    "a": "Hong Kong"
+  },
+  "topic": "East Asian cities",
+  "bonuses": [
+    {
+      "q": "Which Chinese city is home to the Bund waterfront?",
+      "a": "Shanghai"
+    },
+    {
+      "q": "Which former Portuguese colony, now part of China, is known for its casinos?",
+      "a": "Macau"
+    },
+    {
+      "q": "Which Japanese city was the capital of Japan for over a thousand years before Tokyo?",
+      "a": "Kyoto"
+    }
+  ],
+  "updated": "2026-12-04T00:16:11.3898997+08:00"
+}

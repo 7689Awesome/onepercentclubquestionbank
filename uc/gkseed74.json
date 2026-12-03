@@ -1,0 +1,24 @@
+{
+  "id": "gkseed74",
+  "kind": "standard",
+  "starter": {
+    "q": "What name is given to the scientific study of fungi?",
+    "a": "Mycology"
+  },
+  "topic": "Branches of biology",
+  "bonuses": [
+    {
+      "q": "What is the scientific study of plants called?",
+      "a": "Botany"
+    },
+    {
+      "q": "What is the scientific study of birds called?",
+      "a": "Ornithology"
+    },
+    {
+      "q": "What is the scientific study of insects called?",
+      "a": "Entomology"
+    }
+  ],
+  "updated": "2026-12-04T00:16:11.306911+08:00"
+}

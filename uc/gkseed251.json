@@ -1,0 +1,24 @@
+{
+  "id": "gkseed251",
+  "kind": "standard",
+  "starter": {
+    "q": "Which genre, originating in Jamaica in the 1960s, was popularised worldwide by Bob Marley?",
+    "a": "Reggae"
+  },
+  "topic": "Music genres",
+  "bonuses": [
+    {
+      "q": "Which genre originated in Puerto Rico and features the 'dembow' rhythm?",
+      "a": "Reggaeton"
+    },
+    {
+      "q": "Which genre of electronic dance music features a heavy 'wobble' bass and was popularised by Skrillex?",
+      "a": "Dubstep"
+    },
+    {
+      "q": "Which genre of Portuguese music is known for mournful songs about longing?",
+      "a": "Fado"
+    }
+  ],
+  "updated": "2026-12-04T00:16:11.6285062+08:00"
+}

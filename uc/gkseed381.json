@@ -1,0 +1,24 @@
+{
+  "id": "gkseed381",
+  "kind": "standard",
+  "starter": {
+    "q": "How many deadly sins are there in Christian tradition?",
+    "a": "Seven"
+  },
+  "topic": "Seven of anything",
+  "bonuses": [
+    {
+      "q": "How many dwarfs live with Snow White?",
+      "a": "Seven"
+    },
+    {
+      "q": "How many hills was Rome built on?",
+      "a": "Seven"
+    },
+    {
+      "q": "How many wonders of the ancient world were there?",
+      "a": "Seven"
+    }
+  ],
+  "updated": "2026-12-04T00:16:11.8736855+08:00"
+}
