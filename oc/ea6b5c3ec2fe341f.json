@@ -140,109 +140,116 @@
       "kind": "text",
       "clues": [
         {
-          "text": ""
+          "text": "1, 2, 2, and 10, 2 and 10",
+          "html": "1, 2, 2, and 10,\u003cbr\u003e2 and 10"
         },
         {
-          "text": ""
+          "text": "1, 2, 2, and 10, 2 and 10"
         },
         {
-          "text": ""
+          "text": "And 2 and 2 and 1 and 1",
+          "html": "And 2 and 2\u003cbr\u003eand 1 and 1"
         },
         {
-          "text": ""
+          "text": "1, 2, 2, and 10, 2 and 10"
         }
       ],
-      "answer": ""
+      "answer": "Heads, Shoulders, Knees and Toes but how many we have"
     },
     {
       "kind": "text",
       "clues": [
         {
-          "text": ""
+          "text": "Sforzando"
         },
         {
-          "text": ""
+          "text": "State fiscal year"
         },
         {
-          "text": ""
+          "text": "Sound effects"
         },
         {
-          "text": ""
+          "text": "Safe for work"
         }
       ],
-      "answer": ""
+      "answer": "SFZ, SFY, SFX, SFW"
     },
     {
       "kind": "text",
       "clues": [
         {
-          "text": ""
+          "text": "1000 is ALL"
         },
         {
-          "text": ""
+          "text": "100 is CV"
         },
         {
-          "text": ""
+          "text": "10 is J"
         },
         {
-          "text": ""
+          "text": "1 is A"
         }
       ],
-      "answer": ""
+      "answer": "Excel rows and columns (Base 26)"
     },
     {
       "kind": "text",
       "clues": [
         {
-          "text": ""
+          "text": "Homo sapiens"
         },
         {
-          "text": ""
+          "text": "Homo sapiens neanderthalensis",
+          "html": "Homo sapiens\u003cbr\u003eneanderthalensis"
         },
         {
-          "text": ""
+          "text": "Homo erectus"
         },
         {
-          "text": ""
+          "text": "Homo habilis"
         }
       ],
-      "answer": ""
+      "answer": "Human evolution going backwards"
+    },
+    {
+      "kind": "pictures",
+      "clues": [
+        {
+          "text": "",
+          "image": "/media/oc/4f3ba91d5eab894a183dc1d6.png"
+        },
+        {
+          "text": "",
+          "image": "/media/oc/97ba1aaddcdcf55695ff11c9.png"
+        },
+        {
+          "text": "",
+          "image": "/media/oc/46c17cf4ea326ebd7a8cbc2f.png"
+        },
+        {
+          "text": "",
+          "image": "/media/oc/33b4faa510a5318fb00adffb.png"
+        }
+      ],
+      "answer": "Numbers and their mirror images"
     },
     {
       "kind": "text",
       "clues": [
         {
-          "text": ""
+          "text": "23"
         },
         {
-          "text": ""
+          "text": "57"
         },
         {
-          "text": ""
+          "text": "1113"
         },
         {
-          "text": ""
+          "text": "1719"
         }
       ],
-      "answer": ""
-    },
-    {
-      "kind": "text",
-      "clues": [
-        {
-          "text": ""
-        },
-        {
-          "text": ""
-        },
-        {
-          "text": ""
-        },
-        {
-          "text": ""
-        }
-      ],
-      "answer": ""
+      "answer": "Pairs of primes"
     }
   ],
   "walls": [
@@ -345,5 +352,5 @@
       "answers": []
     }
   ],
-  "updated": "2026-12-09T21:42:08.9562313+08:00"
+  "updated": "2026-12-09T21:45:43.0864402+08:00"
 }
