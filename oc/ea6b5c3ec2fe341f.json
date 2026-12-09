@@ -336,21 +336,59 @@
   ],
   "vowels": [
     {
-      "category": "",
-      "answers": []
+      "category": "Hello in different languages",
+      "answers": [
+        "Guten Tag",
+        "Aloha",
+        "Hola",
+        "Buon Giorno"
+      ]
     },
     {
-      "category": "",
-      "answers": []
+      "category": "English words derived from Arabic",
+      "answers": [
+        "Monsoon",
+        "Elixir",
+        "Assassin",
+        "Checkmate"
+      ]
     },
     {
-      "category": "",
-      "answers": []
+      "category": "Arithmetical equations",
+      "answers": [
+        "Three plus four equals seven",
+        "Two squared equals four",
+        "Twelve divided by two equals six",
+        "Five times zero equals zero"
+      ]
     },
     {
-      "category": "",
-      "answers": []
+      "category": "A condiment and a continent",
+      "answers": [
+        "Tabasco and Antarctica",
+        "Mayonnaise and Europe",
+        "Ketchup and Asia",
+        "Mustard and South America"
+      ]
+    },
+    {
+      "category": "Associated with connections or sequences",
+      "answers": [
+        "Synapses",
+        "Fibonacci",
+        "Social networking",
+        "Deoxyribonucleic acid"
+      ]
+    },
+    {
+      "category": "Two wrongs do make a right",
+      "answers": [
+        "The Price Is Wrong Wrong",
+        "Bill of Wrong Wrong",
+        "Wrong Wrong Place, Wrong Wrong Time",
+        "Wrong Wrong Hand Man"
+      ]
     }
   ],
-  "updated": "2026-12-09T21:55:19.7948269+08:00"
+  "updated": "2026-12-09T22:07:04.9040566+08:00"
 }
