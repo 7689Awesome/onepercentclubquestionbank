@@ -257,39 +257,39 @@
       "groups": [
         {
           "clues": [
-            "",
-            "",
-            "",
-            ""
+            "Crumb",
+            "Column",
+            "Debris",
+            "Crochet"
           ],
-          "answer": ""
+          "answer": "End with a silent letter"
         },
         {
           "clues": [
-            "",
-            "",
-            "",
-            ""
+            "Radar",
+            "Pie",
+            "Scatter",
+            "Line"
           ],
-          "answer": ""
+          "answer": "Statistical charts"
         },
         {
           "clues": [
-            "",
-            "",
-            "",
-            ""
+            "Canberra",
+            "William",
+            "Shallot",
+            "Mustard"
           ],
-          "answer": ""
+          "answer": "Begin with modal verbs"
         },
         {
           "clues": [
-            "",
-            "",
-            "",
-            ""
+            "Newcastle",
+            "Sydney",
+            "Melbourne",
+            "Cairns"
           ],
-          "answer": ""
+          "answer": "Australian cities"
         }
       ]
     },
@@ -297,39 +297,39 @@
       "groups": [
         {
           "clues": [
-            "",
-            "",
-            "",
-            ""
+            "Eric",
+            "Tapas",
+            "Beard",
+            "Top oat"
           ],
-          "answer": ""
+          "answer": "Anagrams of carbohydrate foods"
         },
         {
           "clues": [
-            "",
-            "",
-            "",
-            ""
+            "Doc",
+            "Jar",
+            "Zip",
+            "Wav"
           ],
-          "answer": ""
+          "answer": "File formats"
         },
         {
           "clues": [
-            "",
-            "",
-            "",
-            ""
+            "Sleepy",
+            "Grumpy",
+            "Sneezy",
+            "Dopey"
           ],
-          "answer": ""
+          "answer": "Dwarfs in Snow White"
         },
         {
           "clues": [
-            "",
-            "",
-            "",
-            ""
+            "Bashful",
+            "Cufflink",
+            "Swatch",
+            "Poundbury"
           ],
-          "answer": ""
+          "answer": "Begin with a word meaning \"hit\""
         }
       ]
     }
@@ -352,5 +352,5 @@
       "answers": []
     }
   ],
-  "updated": "2026-12-09T21:45:43.0864402+08:00"
+  "updated": "2026-12-09T21:55:19.7948269+08:00"
 }
