@@ -1,0 +1,360 @@
+{
+  "id": "ocseed004",
+  "name": "Brain Teaser Night",
+  "connections": [
+    {
+      "clues": [
+        {
+          "text": "Bramley"
+        },
+        {
+          "text": "Pink Lady"
+        },
+        {
+          "text": "Granny Smith"
+        },
+        {
+          "text": "Golden Delicious"
+        }
+      ],
+      "answer": "Apple varieties"
+    },
+    {
+      "clues": [
+        {
+          "text": "Bang"
+        },
+        {
+          "text": "Mac"
+        },
+        {
+          "text": "Ben"
+        },
+        {
+          "text": "Apple"
+        }
+      ],
+      "answer": "Big ___"
+    },
+    {
+      "clues": [
+        {
+          "text": "Bratwurst"
+        },
+        {
+          "text": "Antenna"
+        },
+        {
+          "text": "Scatter"
+        },
+        {
+          "text": "Cowboy"
+        }
+      ],
+      "answer": "They hide an animal"
+    },
+    {
+      "clues": [
+        {
+          "text": "Daisy"
+        },
+        {
+          "text": "Pluto"
+        },
+        {
+          "text": "Goofy"
+        },
+        {
+          "text": "Donald"
+        }
+      ],
+      "answer": "Mickey Mouse's friends"
+    },
+    {
+      "clues": [
+        {
+          "text": "Toilet"
+        },
+        {
+          "text": "Paint"
+        },
+        {
+          "text": "Hair"
+        },
+        {
+          "text": "Tooth"
+        }
+      ],
+      "answer": "___brush"
+    },
+    {
+      "clues": [
+        {
+          "text": "Elorde"
+        },
+        {
+          "text": "Nietes"
+        },
+        {
+          "text": "Donaire"
+        },
+        {
+          "text": "Pacquiao"
+        }
+      ],
+      "answer": "Filipino boxing world champions"
+    }
+  ],
+  "sequences": [
+    {
+      "clues": [
+        {
+          "text": "Do"
+        },
+        {
+          "text": "Re"
+        },
+        {
+          "text": "Mi"
+        },
+        {
+          "text": "Fa"
+        }
+      ],
+      "answer": "Solfège: do, re, mi, fa"
+    },
+    {
+      "clues": [
+        {
+          "text": "Pawn"
+        },
+        {
+          "text": "Bishop"
+        },
+        {
+          "text": "Rook"
+        },
+        {
+          "text": "Queen"
+        }
+      ],
+      "answer": "Chess pieces by value: 1, 3, 5, 9"
+    },
+    {
+      "clues": [
+        {
+          "text": "Whiskey"
+        },
+        {
+          "text": "X-ray"
+        },
+        {
+          "text": "Yankee"
+        },
+        {
+          "text": "Zulu"
+        }
+      ],
+      "answer": "The end of the NATO alphabet"
+    },
+    {
+      "clues": [
+        {
+          "text": "Mark"
+        },
+        {
+          "text": "Luke"
+        },
+        {
+          "text": "John"
+        },
+        {
+          "text": "Acts"
+        }
+      ],
+      "answer": "New Testament books in order (after Matthew)"
+    },
+    {
+      "clues": [
+        {
+          "text": "Washington"
+        },
+        {
+          "text": "Adams"
+        },
+        {
+          "text": "Jefferson"
+        },
+        {
+          "text": "Madison"
+        }
+      ],
+      "answer": "The first US presidents"
+    },
+    {
+      "clues": [
+        {
+          "text": "Lunes"
+        },
+        {
+          "text": "Martes"
+        },
+        {
+          "text": "Miyerkules"
+        },
+        {
+          "text": "Huwebes"
+        }
+      ],
+      "answer": "Days of the week in Tagalog"
+    }
+  ],
+  "walls": [
+    {
+      "groups": [
+        {
+          "clues": [
+            "Reef",
+            "Bowline",
+            "Sheepshank",
+            "Granny"
+          ],
+          "answer": "Knots"
+        },
+        {
+          "clues": [
+            "Will",
+            "Maggie",
+            "Sam",
+            "Patti"
+          ],
+          "answer": "Famous Smiths"
+        },
+        {
+          "clues": [
+            "Bowler",
+            "Fedora",
+            "Trilby",
+            "Stetson"
+          ],
+          "answer": "Hats"
+        },
+        {
+          "clues": [
+            "Suez",
+            "Kiel",
+            "Corinth",
+            "Panama"
+          ],
+          "answer": "Canals"
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "clues": [
+            "Taho",
+            "Isaw",
+            "Kwek-kwek",
+            "Balut"
+          ],
+          "answer": "Filipino street food"
+        },
+        {
+          "clues": [
+            "Halo-halo",
+            "Leche flan",
+            "Bibingka",
+            "Puto"
+          ],
+          "answer": "Filipino desserts"
+        },
+        {
+          "clues": [
+            "Pikachu",
+            "Snorlax",
+            "Eevee",
+            "Jigglypuff"
+          ],
+          "answer": "Original 151 Pokémon"
+        },
+        {
+          "clues": [
+            "Snow",
+            "Foot",
+            "Meat",
+            "Poké"
+          ],
+          "answer": "___ball"
+        }
+      ]
+    }
+  ],
+  "vowels": [
+    {
+      "category": "Board games",
+      "answers": [
+        "Monopoly",
+        "Scrabble",
+        "Cluedo",
+        "Snakes and Ladders"
+      ]
+    },
+    {
+      "category": "Planets",
+      "answers": [
+        "Neptune",
+        "Saturn",
+        "Jupiter",
+        "Mercury"
+      ]
+    },
+    {
+      "category": "In a hospital",
+      "answers": [
+        "Stethoscope",
+        "Wheelchair",
+        "X-ray machine",
+        "Bandage"
+      ]
+    },
+    {
+      "category": "Famous Filipinos",
+      "answers": [
+        "Jose Rizal",
+        "Lea Salonga",
+        "Manny Pacquiao",
+        "Pia Wurtzbach"
+      ]
+    },
+    {
+      "category": "Breakfast foods",
+      "answers": [
+        "Scrambled eggs",
+        "Pancakes",
+        "Porridge",
+        "French toast"
+      ]
+    },
+    {
+      "category": "Musical instruments",
+      "answers": [
+        "Saxophone",
+        "Ukulele",
+        "Xylophone",
+        "Tambourine"
+      ]
+    },
+    {
+      "category": "Football clubs",
+      "answers": [
+        "Manchester United",
+        "Real Madrid",
+        "Barcelona",
+        "Liverpool"
+      ]
+    }
+  ],
+  "updated": "2026-12-15T22:01:02.717692+08:00"
+}

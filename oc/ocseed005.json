@@ -1,0 +1,360 @@
+{
+  "id": "ocseed005",
+  "name": "Movie \u0026 Music Night",
+  "connections": [
+    {
+      "clues": [
+        {
+          "text": "Cal"
+        },
+        {
+          "text": "Ruth"
+        },
+        {
+          "text": "Rose"
+        },
+        {
+          "text": "Jack"
+        }
+      ],
+      "answer": "Characters in Titanic"
+    },
+    {
+      "clues": [
+        {
+          "text": "Back in Black"
+        },
+        {
+          "text": "Rumours"
+        },
+        {
+          "text": "The Dark Side of the Moon"
+        },
+        {
+          "text": "Thriller"
+        }
+      ],
+      "answer": "Best-selling albums of all time"
+    },
+    {
+      "clues": [
+        {
+          "text": "Tito"
+        },
+        {
+          "text": "Marlon"
+        },
+        {
+          "text": "Jermaine"
+        },
+        {
+          "text": "Michael"
+        }
+      ],
+      "answer": "The Jackson 5"
+    },
+    {
+      "clues": [
+        {
+          "text": "Smelly Cat"
+        },
+        {
+          "text": "Pivot!"
+        },
+        {
+          "text": "We were on a break"
+        },
+        {
+          "text": "How you doin'?"
+        }
+      ],
+      "answer": "Friends (the sitcom)"
+    },
+    {
+      "clues": [
+        {
+          "text": "TomKat"
+        },
+        {
+          "text": "Kimye"
+        },
+        {
+          "text": "Bennifer"
+        },
+        {
+          "text": "Brangelina"
+        }
+      ],
+      "answer": "Celebrity couple nicknames"
+    },
+    {
+      "clues": [
+        {
+          "text": "Morissette"
+        },
+        {
+          "text": "Sarah Geronimo"
+        },
+        {
+          "text": "Regine Velasquez"
+        },
+        {
+          "text": "Lea Salonga"
+        }
+      ],
+      "answer": "Filipina singers"
+    }
+  ],
+  "sequences": [
+    {
+      "clues": [
+        {
+          "text": "Philosopher's Stone"
+        },
+        {
+          "text": "Chamber of Secrets"
+        },
+        {
+          "text": "Prisoner of Azkaban"
+        },
+        {
+          "text": "Goblet of Fire"
+        }
+      ],
+      "answer": "Harry Potter books in order"
+    },
+    {
+      "clues": [
+        {
+          "text": "A New Hope"
+        },
+        {
+          "text": "The Empire Strikes Back"
+        },
+        {
+          "text": "Return of the Jedi"
+        },
+        {
+          "text": "The Phantom Menace"
+        }
+      ],
+      "answer": "Star Wars films in release order"
+    },
+    {
+      "clues": [
+        {
+          "text": "Fearless"
+        },
+        {
+          "text": "Speak Now"
+        },
+        {
+          "text": "Red"
+        },
+        {
+          "text": "1989"
+        }
+      ],
+      "answer": "Taylor Swift albums in order"
+    },
+    {
+      "clues": [
+        {
+          "text": "Sean Connery"
+        },
+        {
+          "text": "George Lazenby"
+        },
+        {
+          "text": "Roger Moore"
+        },
+        {
+          "text": "Timothy Dalton"
+        }
+      ],
+      "answer": "James Bond actors in order"
+    },
+    {
+      "clues": [
+        {
+          "text": "Snow White"
+        },
+        {
+          "text": "Pinocchio"
+        },
+        {
+          "text": "Fantasia"
+        },
+        {
+          "text": "Dumbo"
+        }
+      ],
+      "answer": "Disney's first animated films"
+    },
+    {
+      "clues": [
+        {
+          "text": "Toy Story"
+        },
+        {
+          "text": "A Bug's Life"
+        },
+        {
+          "text": "Toy Story 2"
+        },
+        {
+          "text": "Monsters, Inc."
+        }
+      ],
+      "answer": "Pixar films in order"
+    }
+  ],
+  "walls": [
+    {
+      "groups": [
+        {
+          "clues": [
+            "Scary",
+            "Sporty",
+            "Posh",
+            "Baby"
+          ],
+          "answer": "Spice Girls"
+        },
+        {
+          "clues": [
+            "Ginger",
+            "Cumin",
+            "Paprika",
+            "Saffron"
+          ],
+          "answer": "Spices"
+        },
+        {
+          "clues": [
+            "John",
+            "Paul",
+            "George",
+            "Ringo"
+          ],
+          "answer": "The Beatles"
+        },
+        {
+          "clues": [
+            "Happy",
+            "Sleepy",
+            "Grumpy",
+            "Doc"
+          ],
+          "answer": "Seven Dwarfs"
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "clues": [
+            "Titanic",
+            "Parasite",
+            "Gladiator",
+            "Oppenheimer"
+          ],
+          "answer": "Best Picture Oscar winners"
+        },
+        {
+          "clues": [
+            "Vogue",
+            "Frozen",
+            "Holiday",
+            "Music"
+          ],
+          "answer": "Madonna songs"
+        },
+        {
+          "clues": [
+            "Moana",
+            "Encanto",
+            "Tangled",
+            "Coco"
+          ],
+          "answer": "Disney animated films"
+        },
+        {
+          "clues": [
+            "Time",
+            "Wired",
+            "Forbes",
+            "Esquire"
+          ],
+          "answer": "Magazines"
+        }
+      ]
+    }
+  ],
+  "vowels": [
+    {
+      "category": "Boy bands",
+      "answers": [
+        "Backstreet Boys",
+        "One Direction",
+        "Westlife",
+        "Boyzone"
+      ]
+    },
+    {
+      "category": "Superheroes",
+      "answers": [
+        "Wonder Woman",
+        "Black Panther",
+        "Aquaman",
+        "Spider-Man"
+      ]
+    },
+    {
+      "category": "Sitcoms",
+      "answers": [
+        "Friends",
+        "The Office",
+        "Seinfeld",
+        "Modern Family"
+      ]
+    },
+    {
+      "category": "Taylor Swift songs",
+      "answers": [
+        "Shake It Off",
+        "Love Story",
+        "Anti-Hero",
+        "Blank Space"
+      ]
+    },
+    {
+      "category": "Oscar-winning actors",
+      "answers": [
+        "Tom Hanks",
+        "Meryl Streep",
+        "Leonardo DiCaprio",
+        "Emma Stone"
+      ]
+    },
+    {
+      "category": "Filipino films",
+      "answers": [
+        "Heneral Luna",
+        "Four Sisters and a Wedding",
+        "Hello, Love, Goodbye",
+        "Rewind"
+      ]
+    },
+    {
+      "category": "Video games",
+      "answers": [
+        "Minecraft",
+        "Tetris",
+        "Fortnite",
+        "Mario Kart"
+      ]
+    }
+  ],
+  "updated": "2026-12-15T22:01:02.7212926+08:00"
+}

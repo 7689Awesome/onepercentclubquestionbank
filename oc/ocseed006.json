@@ -1,0 +1,351 @@
+{
+  "id": "ocseed006",
+  "name": "Family Night (easier)",
+  "connections": [
+    {
+      "clues": [
+        {
+          "text": "New York taxi"
+        },
+        {
+          "text": "Minion"
+        },
+        {
+          "text": "Sunflower"
+        },
+        {
+          "text": "Banana"
+        }
+      ],
+      "answer": "Yellow things"
+    },
+    {
+      "clues": [
+        {
+          "text": "Smee"
+        },
+        {
+          "text": "Wendy"
+        },
+        {
+          "text": "Tinker Bell"
+        },
+        {
+          "text": "Captain Hook"
+        }
+      ],
+      "answer": "Peter Pan characters"
+    },
+    {
+      "clues": [
+        {
+          "text": "Wombat"
+        },
+        {
+          "text": "Platypus"
+        },
+        {
+          "text": "Koala"
+        },
+        {
+          "text": "Kangaroo"
+        }
+      ],
+      "answer": "Australian animals"
+    },
+    {
+      "clues": [
+        {
+          "text": "Zip"
+        },
+        {
+          "text": "Comb"
+        },
+        {
+          "text": "Saw"
+        },
+        {
+          "text": "Shark"
+        }
+      ],
+      "answer": "Things with teeth"
+    },
+    {
+      "clues": [
+        {
+          "text": "The black ball in pool"
+        },
+        {
+          "text": "An octagon's sides"
+        },
+        {
+          "text": "A spider's legs"
+        },
+        {
+          "text": "An octopus's arms"
+        }
+      ],
+      "answer": "Eight"
+    },
+    {
+      "clues": [
+        {
+          "text": "Kare-kare"
+        },
+        {
+          "text": "Sinigang"
+        },
+        {
+          "text": "Lechon"
+        },
+        {
+          "text": "Adobo"
+        }
+      ],
+      "answer": "Filipino dishes"
+    }
+  ],
+  "sequences": [
+    {
+      "clues": [
+        {
+          "text": "Red"
+        },
+        {
+          "text": "Orange"
+        },
+        {
+          "text": "Yellow"
+        },
+        {
+          "text": "Green"
+        }
+      ],
+      "answer": "Colours of the rainbow"
+    },
+    {
+      "clues": [
+        {
+          "text": "Baby"
+        },
+        {
+          "text": "Toddler"
+        },
+        {
+          "text": "Child"
+        },
+        {
+          "text": "Teenager"
+        }
+      ],
+      "answer": "Growing up"
+    },
+    {
+      "clues": [
+        {
+          "text": "Frogspawn"
+        },
+        {
+          "text": "Tadpole"
+        },
+        {
+          "text": "Froglet"
+        },
+        {
+          "text": "Frog"
+        }
+      ],
+      "answer": "A frog's life"
+    },
+    {
+      "clues": [
+        {
+          "text": "January"
+        },
+        {
+          "text": "March"
+        },
+        {
+          "text": "May"
+        },
+        {
+          "text": "July"
+        }
+      ],
+      "answer": "Every other month"
+    },
+    {
+      "clues": [
+        {
+          "text": "2"
+        },
+        {
+          "text": "4"
+        },
+        {
+          "text": "8"
+        },
+        {
+          "text": "16"
+        }
+      ],
+      "answer": "Doubling"
+    },
+    {
+      "clues": [
+        {
+          "text": "Small"
+        },
+        {
+          "text": "Medium"
+        },
+        {
+          "text": "Large"
+        },
+        {
+          "text": "Extra Large"
+        }
+      ],
+      "answer": "Clothes sizes"
+    }
+  ],
+  "walls": [
+    {
+      "groups": [
+        {
+          "clues": [
+            "Mango",
+            "Lemon",
+            "Kiwi",
+            "Banana"
+          ],
+          "answer": "Fruits"
+        },
+        {
+          "clues": [
+            "Robin",
+            "Eagle",
+            "Parrot",
+            "Owl"
+          ],
+          "answer": "Birds"
+        },
+        {
+          "clues": [
+            "Apple",
+            "Google",
+            "Samsung",
+            "Nokia"
+          ],
+          "answer": "Tech companies"
+        },
+        {
+          "clues": [
+            "Nile",
+            "Thames",
+            "Pasig",
+            "Amazon"
+          ],
+          "answer": "Rivers"
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "clues": [
+            "Spade",
+            "Club",
+            "Diamond",
+            "Heart"
+          ],
+          "answer": "Card suits"
+        },
+        {
+          "clues": [
+            "Circle",
+            "Square",
+            "Triangle",
+            "Star"
+          ],
+          "answer": "Shapes"
+        },
+        {
+          "clues": [
+            "Snow",
+            "Rain",
+            "Hail",
+            "Fog"
+          ],
+          "answer": "Weather"
+        },
+        {
+          "clues": [
+            "Moon",
+            "Sun",
+            "Kite",
+            "Plane"
+          ],
+          "answer": "Things in the sky"
+        }
+      ]
+    }
+  ],
+  "vowels": [
+    {
+      "category": "Farm animals",
+      "answers": [
+        "Chicken",
+        "Donkey",
+        "Horse",
+        "Sheep"
+      ]
+    },
+    {
+      "category": "Fruits",
+      "answers": [
+        "Watermelon",
+        "Pineapple",
+        "Strawberry",
+        "Banana"
+      ]
+    },
+    {
+      "category": "Colours",
+      "answers": [
+        "Purple",
+        "Orange",
+        "Turquoise",
+        "Yellow"
+      ]
+    },
+    {
+      "category": "School subjects",
+      "answers": [
+        "Mathematics",
+        "Science",
+        "History",
+        "Geography"
+      ]
+    },
+    {
+      "category": "Sports",
+      "answers": [
+        "Basketball",
+        "Volleyball",
+        "Swimming",
+        "Badminton"
+      ]
+    },
+    {
+      "category": "Toys",
+      "answers": [
+        "Teddy bear",
+        "Yo-yo",
+        "Building blocks",
+        "Jigsaw puzzle"
+      ]
+    }
+  ],
+  "updated": "2026-12-15T22:01:02.722317+08:00"
+}

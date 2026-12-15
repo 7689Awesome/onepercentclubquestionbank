@@ -1,0 +1,360 @@
+{
+  "id": "ocseed007",
+  "name": "Quizmaster's Challenge (harder)",
+  "connections": [
+    {
+      "clues": [
+        {
+          "text": "Sapphire"
+        },
+        {
+          "text": "Emerald"
+        },
+        {
+          "text": "Ruby"
+        },
+        {
+          "text": "Diamond"
+        }
+      ],
+      "answer": "Wedding anniversaries (45, 55, 40, 60)"
+    },
+    {
+      "clues": [
+        {
+          "text": "Puck"
+        },
+        {
+          "text": "Ophelia"
+        },
+        {
+          "text": "Titania"
+        },
+        {
+          "text": "Miranda"
+        }
+      ],
+      "answer": "Moons of Uranus"
+    },
+    {
+      "clues": [
+        {
+          "text": "Doha"
+        },
+        {
+          "text": "Lima"
+        },
+        {
+          "text": "Oslo"
+        },
+        {
+          "text": "Rome"
+        }
+      ],
+      "answer": "Four-letter capital cities"
+    },
+    {
+      "clues": [
+        {
+          "text": "Shinto"
+        },
+        {
+          "text": "Chinese"
+        },
+        {
+          "text": "Earth"
+        },
+        {
+          "text": "Handsome"
+        }
+      ],
+      "answer": "They start with a body part"
+    },
+    {
+      "clues": [
+        {
+          "text": "Starbar"
+        },
+        {
+          "text": "Galaxy"
+        },
+        {
+          "text": "Milky Way"
+        },
+        {
+          "text": "Mars"
+        }
+      ],
+      "answer": "Chocolate bars named after space"
+    },
+    {
+      "clues": [
+        {
+          "text": "Humabon"
+        },
+        {
+          "text": "Legazpi"
+        },
+        {
+          "text": "Lapu-Lapu"
+        },
+        {
+          "text": "Magellan"
+        }
+      ],
+      "answer": "The Spanish arrival in the Philippines"
+    }
+  ],
+  "sequences": [
+    {
+      "clues": [
+        {
+          "text": "Wood"
+        },
+        {
+          "text": "Tin"
+        },
+        {
+          "text": "Crystal"
+        },
+        {
+          "text": "China"
+        }
+      ],
+      "answer": "Anniversaries: 5th, 10th, 15th, 20th"
+    },
+    {
+      "clues": [
+        {
+          "text": "Mercury"
+        },
+        {
+          "text": "Gemini"
+        },
+        {
+          "text": "Apollo"
+        },
+        {
+          "text": "Space Shuttle"
+        }
+      ],
+      "answer": "NASA crewed programmes in order"
+    },
+    {
+      "clues": [
+        {
+          "text": "Kilo"
+        },
+        {
+          "text": "Mega"
+        },
+        {
+          "text": "Giga"
+        },
+        {
+          "text": "Tera"
+        }
+      ],
+      "answer": "Metric prefixes, each 1,000 times bigger"
+    },
+    {
+      "clues": [
+        {
+          "text": "Corazon Aquino"
+        },
+        {
+          "text": "Fidel Ramos"
+        },
+        {
+          "text": "Joseph Estrada"
+        },
+        {
+          "text": "Gloria Macapagal Arroyo"
+        }
+      ],
+      "answer": "Philippine presidents in order"
+    },
+    {
+      "clues": [
+        {
+          "text": "Athens"
+        },
+        {
+          "text": "Beijing"
+        },
+        {
+          "text": "London"
+        },
+        {
+          "text": "Rio de Janeiro"
+        }
+      ],
+      "answer": "Summer Olympics: 2004, 2008, 2012, 2016"
+    },
+    {
+      "clues": [
+        {
+          "text": "Triangle"
+        },
+        {
+          "text": "Square"
+        },
+        {
+          "text": "Pentagon"
+        },
+        {
+          "text": "Hexagon"
+        }
+      ],
+      "answer": "Polygons by number of sides"
+    }
+  ],
+  "walls": [
+    {
+      "groups": [
+        {
+          "clues": [
+            "Alpha",
+            "Sigma",
+            "Gamma",
+            "Kappa"
+          ],
+          "answer": "Greek letters"
+        },
+        {
+          "clues": [
+            "Delta",
+            "Emirates",
+            "Qantas",
+            "Cebu Pacific"
+          ],
+          "answer": "Airlines"
+        },
+        {
+          "clues": [
+            "Omega",
+            "Rolex",
+            "Seiko",
+            "Casio"
+          ],
+          "answer": "Watch brands"
+        },
+        {
+          "clues": [
+            "Python",
+            "Java",
+            "Ruby",
+            "Swift"
+          ],
+          "answer": "Programming languages"
+        }
+      ]
+    },
+    {
+      "groups": [
+        {
+          "clues": [
+            "Navy",
+            "Cyan",
+            "Azure",
+            "Teal"
+          ],
+          "answer": "Shades of blue"
+        },
+        {
+          "clues": [
+            "Neon",
+            "Argon",
+            "Iron",
+            "Cobalt"
+          ],
+          "answer": "Elements"
+        },
+        {
+          "clues": [
+            "Mallard",
+            "Eider",
+            "Pintail",
+            "Wigeon"
+          ],
+          "answer": "Ducks"
+        },
+        {
+          "clues": [
+            "Excel",
+            "Outlook",
+            "Teams",
+            "Word"
+          ],
+          "answer": "Microsoft apps"
+        }
+      ]
+    }
+  ],
+  "vowels": [
+    {
+      "category": "Shakespeare plays",
+      "answers": [
+        "Macbeth",
+        "Othello",
+        "King Lear",
+        "The Tempest"
+      ]
+    },
+    {
+      "category": "Philosophers",
+      "answers": [
+        "Aristotle",
+        "Confucius",
+        "Nietzsche",
+        "Descartes"
+      ]
+    },
+    {
+      "category": "Elements",
+      "answers": [
+        "Oxygen",
+        "Uranium",
+        "Aluminium",
+        "Titanium"
+      ]
+    },
+    {
+      "category": "Currencies",
+      "answers": [
+        "Philippine peso",
+        "Japanese yen",
+        "Indian rupee",
+        "Swiss franc"
+      ]
+    },
+    {
+      "category": "Wonders of the ancient world",
+      "answers": [
+        "Great Pyramid of Giza",
+        "Hanging Gardens of Babylon",
+        "Colossus of Rhodes",
+        "Lighthouse of Alexandria"
+      ]
+    },
+    {
+      "category": "Constellations",
+      "answers": [
+        "Orion",
+        "Ursa Major",
+        "Cassiopeia",
+        "Scorpius"
+      ]
+    },
+    {
+      "category": "Philippine provinces",
+      "answers": [
+        "Batangas",
+        "Pampanga",
+        "Ilocos Norte",
+        "Palawan"
+      ]
+    }
+  ],
+  "updated": "2026-12-15T22:01:02.7228717+08:00"
+}
